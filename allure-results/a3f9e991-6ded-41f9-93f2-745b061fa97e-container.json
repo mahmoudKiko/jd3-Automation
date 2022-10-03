@@ -1,0 +1,1 @@
+{"uuid":"a3f9e991-6ded-41f9-93f2-745b061fa97e","name":"RegisterTest","children":["422bf0c0-f6c3-4e37-b3a9-9b95c6d4bbb7"],"befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1664470462989,"stop":1664470473427}],"afters":[],"start":1664470462901,"stop":1664470478786}
