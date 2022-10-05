@@ -43,7 +43,7 @@ public class SeleniumBaseTest {
         capabilities.setCapability("browser_version", "latest");
         capabilities.setCapability("os", "Windows");
         capabilities.setCapability("name", "Login scenario dark and happy"); // test name
-        capabilities.setCapability("build", "Login"); // CI/CD job or build name
+        capabilities.setCapability("build", "ResetPassword"); // CI/CD job or build name
 
 /*
         capabilities.setCapability("browserstack.networkLogs", "true");
@@ -52,13 +52,11 @@ public class SeleniumBaseTest {
         capabilities.setCapability("browserstack.console", "info");*/
 
 
-
-
         //open browser stack run remotely
-        //driver = new RemoteWebDriver(new URL(URL), capabilities);
+        driver = new RemoteWebDriver(new URL(URL), capabilities);
 
         //open browser run local
-        driver = BrowserFactory.getBrowser();
+        //driver = BrowserFactory.getBrowser();
 
         builder = new Actions(driver);
         js = (JavascriptExecutor) driver;

@@ -12,5 +12,13 @@ public class ElementXpath {
     //Login
     public static final String PASSWORD_LOGIN = "//div[2]/div/input";
 
+    //Forgot
+    public static final String FORGOT_PASSWORD = "//input";
+    public static final String FIRST_EMAIL_FORGOT_PASSWORD = "//td[contains(.,'JD3-TV - Reset your password')]";
 
+
+
+    //ResetPassword
+    public static final String RESET_PASSWORD = "//input";
+    public static final String CONFIRMATION_PASSWORD = "//div[2]/div/input";
 }

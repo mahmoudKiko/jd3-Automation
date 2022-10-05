@@ -16,7 +16,7 @@ public class RegisterScenario extends SeleniumBaseTest {
     By userName = By.id(ElementID.NAME_REGISTER);
     By email = By.id(ElementID.EMAIL_REGISTER);
     By password = By.xpath(ElementXpath.PASSWORD);
-    By createAccount = By.cssSelector(ElementCSS.RegisterBTN);
+    By createAccount = By.cssSelector(ElementCSS.REGISTERBTN);
 
     By openMail = By.xpath(ElementXpath.OPEN_MAIL);
     By openClickHere = By.xpath(ElementXpath.OPEN_CLICK_HERE);

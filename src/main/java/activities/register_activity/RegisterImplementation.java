@@ -94,7 +94,7 @@ public class RegisterImplementation extends UserData {
 
     }
     public void verifyEmail() throws InterruptedException {
-        Thread.sleep(2200);
+        Thread.sleep(4200);
         registerScenario.clickOnEmail();
         Thread.sleep(1200);
         registerScenario.clickOnClickHere();

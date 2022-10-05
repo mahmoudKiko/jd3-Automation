@@ -6,14 +6,14 @@ import selenium.base.SeleniumBaseTest;
 
 public class LoginAssertion extends SeleniumBaseTest {
 
-    String actual;
+     String actual;
 
 
     String exceptedEmailFieldSuccess = "";
     String exceptedPasswordFieldSuccess = "";
     String exceptedEmailFieldError = "Enter a valid email address !";
     String exceptedPasswordFieldError = "The password field is required";
-    String exceptedEmailِAndPasswordError = "Please check your email and password !";
+    String  exceptedEmailِAndPasswordError = "Please check your email and password !";
     String exceptedPasswordLessThan6Characters = "The password field must be at least 6 characters";
 
 
