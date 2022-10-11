@@ -78,15 +78,15 @@ public class ForgetPasswordImplementation extends UserData {
 
     public void happyScenarioInResetPassword() throws InterruptedException {
         forgetPasswordScenario.clearAllInResetPassword();
-        forgetPasswordScenario.enterFillPassword("123456789");
-        forgetPasswordScenario.enterFillConfirmationPassword("123456789");
+        forgetPasswordScenario.enterFillPassword("123456789aaa");
+        forgetPasswordScenario.enterFillConfirmationPassword("123456789aaa");
         forgetPasswordScenario.clickOnResetPassBtn();
         Thread.sleep(2200);
     }
 
     public void loginAfterResetPasswordOldPassword() throws InterruptedException {
         forgetPasswordScenario.enterFillEmailAfterReset("mil1664835458783@mailinator.com");
-        forgetPasswordScenario.enterFillPasswordAfterReset("123456789aa");
+        forgetPasswordScenario.enterFillPasswordAfterReset("123456789"); //fill old password
         forgetPasswordScenario.clickOnLoginBtnAfterReset();
         Thread.sleep(1200);
         assertion.assertEmailAndPasswordField(assertion.exceptedEmailِAndPasswordError);
@@ -95,7 +95,7 @@ public class ForgetPasswordImplementation extends UserData {
 
    public void loginAfterResetPasswordNewPassword() throws InterruptedException {
         forgetPasswordScenario.clearPassword();
-        forgetPasswordScenario.enterFillPasswordAfterReset("123456789");
+        forgetPasswordScenario.enterFillPasswordAfterReset("123456789aaa"); // fill same which in happyScenarioInResetPassword
         forgetPasswordScenario.clickOnLoginBtnAfterReset();
         Thread.sleep(3200);
     }

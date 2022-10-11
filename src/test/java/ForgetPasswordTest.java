@@ -45,7 +45,7 @@ public class ForgetPasswordTest extends SeleniumBaseTest {
     }
 
     @Test
-    public void phaseLoginAfterReset() throws InterruptedException, MalformedURLException {
+    public void phase5LoginAfterReset() throws InterruptedException, MalformedURLException {
         forgetPasswodImplementation.loginAfterResetPasswordOldPassword();
         forgetPasswodImplementation.loginAfterResetPasswordNewPassword();
         driver.quit();

@@ -46,7 +46,7 @@ public class LoginTest  extends SeleniumBaseTest {
     }
     @Test
     public void phase7fillHappyScenario() throws InterruptedException {
-        loginImplementation.fillHappyScenario();
+        loginImplementation.fillHappyScenario("mahmoud@rytalo.com", "123456");
         driver.quit();
 
     }

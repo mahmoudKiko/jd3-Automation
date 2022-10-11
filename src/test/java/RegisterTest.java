@@ -10,7 +10,7 @@ public class RegisterTest extends SeleniumBaseTest {
     RegisterImplementation registerImplementation;
     RegisterMails registerMails;
 
-@BeforeTest
+//@BeforeTest
     public void setUp() throws MalformedURLException {
         initSingleDriver();
         registerImplementation = new RegisterImplementation();
